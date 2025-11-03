@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom glow & animation classes (add to tailwind.config.js if needed) */
+@layer utilities {
+  .animate-fadeIn {
+    animation: fadeIn 0.6s cubic-bezier(0.42, 0, 0.58, 1) both;
+  }
+  .animate-pop {
+    animation: popIn 0.3s cubic-bezier(0.42, 0, 0.58, 1);
+  }
+  .animate-glow {
+    box-shadow: 0 0 12px 0 #ff6f00cc, 0 0 24px 0 #ff6f0020;
+  }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(18px);}
+  100% { opacity: 1; transform: none;}
+}
+@keyframes popIn {
+  0% { transform: scale(0.8);}
+  80% { transform: scale(1.08);}
+  100% { transform: scale(1);}
+}
